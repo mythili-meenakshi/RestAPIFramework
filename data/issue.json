@@ -1,0 +1,13 @@
+{
+    "fields": {
+       "project":
+       { 
+          "key": "WEB"
+       },
+       "summary"	: "This is new Issue created REST ASSURED",
+       "description": "Automated testing using REST ASSURED",
+       "issuetype": {
+          "name": "Bug"
+       }
+   }
+}
